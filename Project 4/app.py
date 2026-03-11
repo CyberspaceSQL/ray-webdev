@@ -36,6 +36,9 @@ class User(db.Model):
 @app.route('/register', methods=['POST', 'GET'])
 def register(): 
     data = request.get_json()
+    existing_user = User.query.filter_by(username=data['username'], email=data['email']).first()
+    if existing_user:
+        return jsonify({'Message': 'Student already exists, try registering another student'}), 409
     all_user = User( username=data['username'], email=data['email'])
     db.session.add(all_user)
     db.session.commit()
@@ -58,6 +61,8 @@ def get_student():
 def delete():
     data = request.get_json()
     user = User.query.filter_by(username=data['username']).first()
+    if user is None:
+        return jsonify({'Message': 'Student not found'}), 404
     db.session.delete(user)
     db.session.commit()
     return jsonify({'Message' : 'Student deleted successfully'}), 200
@@ -67,6 +72,8 @@ def delete():
 def update():
     data = request.get_json()
     user = User.query.filter_by(username=data['username']).first()
+    if user is None:
+        return jsonify({'Message': 'Enter a Username'}), 409
     user.username = data['new_username']
     user.email = data['new_email']
     db.session.commit()
