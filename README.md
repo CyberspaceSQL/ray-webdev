@@ -1,10 +1,10 @@
 # ray-webdev
-A collection of my web development projects built with HTML, CSS, JavaScript, React, and modern frameworks
+A collection of my web development projects built with HTML, CSS, JavaScript, React, Python, Flask, and modern frameworks
 
 # Web Development Projects  
 
-Welcome to **Ray-webDev**  — my personal repository for all **web development projects**.  
-Here you'll find a collection of projects built with **HTML, CSS, JavaScript, React, and other modern frameworks**.
+Welcome to **Ray-webDev** — my personal repository for all **web development projects**.  
+Here you'll find a collection of projects built with **HTML, CSS, JavaScript, Python, Flask, and other modern frameworks**.
 
 ---
 
@@ -12,27 +12,36 @@ Here you'll find a collection of projects built with **HTML, CSS, JavaScript, Re
 
 ### 🌐 **Frontend Projects**
 
-### ⚛️ **React Projects**
 
 ### 📜 **JavaScript Mini-Projects**
 
+### 🐍 **Python & Backend Projects**
+
+#### Student Portal API
+A RESTful backend API for a student management system built with Flask and SQLAlchemy.
+- Full CRUD functionality (Create, Read, Update, Delete)
+- Relational SQLite database with one-to-many relationships
+- 4 API endpoints tested with Postman
+- **Tech:** Python, Flask, Flask-SQLAlchemy, SQLite, Postman
 
 ---
 
 ## 🛠️ Tech Stack  
 
-| Category    | Technologies |
-|------------|-----------------------------|
+| Category | Technologies |
+|----------|-----------------------------|
 | **Frontend** | HTML5, CSS3, JavaScript (ES6+) |
-| **Frameworks** | React, Next.js *(soon)* |
-| **Tools** | Git, GitHub, VS Code |
+| **Frameworks** | Flask, React *(soon)* |
+| **Backend** | Python, Flask, SQLAlchemy |
+| **Database** | SQLite |
+| **Tools** | Git, GitHub, VS Code, Postman |
 
 ---
 
 ## 📌 Goals for This Repository  
-✔️ Build modern, responsive UI components  
-✔️ Practice React and JavaScript daily  
+✔️ Build modern, responsive UI components   
 ✔️ Learn best coding practices  
+✔️ Build backend APIs with Python and Flask  
 ✔️ Showcase projects for my portfolio  
 
 ---
@@ -45,8 +54,4 @@ Here you'll find a collection of projects built with **HTML, CSS, JavaScript, Re
 
 ---
 
-### ⭐ If you like this repository, consider **starring** it!  
-
----
-
-
+### ⭐ If you like this repository, consider **starring** it!
